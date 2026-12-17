@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000007",
+  "position": {
+    "x": 12,
+    "y": 450,
+    "z": 6,
+    "width": 860,
+    "height": 245,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Claims"
+                    }
+                  },
+                  "Property": "claim_year"
+                }
+              },
+              "queryRef": "Claims.claim_year",
+              "nativeQueryRef": "claim_year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Claims"
+                    }
+                  },
+                  "Property": "Total paid"
+                }
+              },
+              "queryRef": "Claims.Total paid",
+              "nativeQueryRef": "Total paid"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Claims"
+                    }
+                  },
+                  "Property": "Claims counted"
+                }
+              },
+              "queryRef": "Claims.Claims counted",
+              "nativeQueryRef": "Claims counted"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Claims"
+                    }
+                  },
+                  "Property": "Members with claims"
+                }
+              },
+              "queryRef": "Claims.Members with claims",
+              "nativeQueryRef": "Members with claims"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Claims"
+                    }
+                  },
+                  "Property": "Average paid per claim"
+                }
+              },
+              "queryRef": "Claims.Average paid per claim",
+              "nativeQueryRef": "Average paid per claim"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
